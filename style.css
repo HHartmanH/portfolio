@@ -37,10 +37,10 @@ main{max-width:1440px;margin:auto;padding:0 clamp(16px,4vw,48px) 56px}
 .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px -18px rgba(0,0,0,.35)}
 .img{aspect-ratio:16/9;display:block;width:100%;height:auto;object-fit:cover}
 .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
-.top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.top{display:flex;flex-direction:column;gap:6px}
 h2{font:700 22px/1.15 Sora,sans-serif;margin:0}
-.when{color:rgba(255,255,255,.82);font-size:13px;white-space:nowrap}
-.ctx{margin:-6px 0 2px;font-size:14px;font-style:italic;color:rgba(255,255,255,.82)}
+.when{color:rgba(255,255,255,.82);font-size:13px;font-weight:600}
+.ctx{margin:-8px 0 2px;font-size:14px;font-style:italic;color:rgba(255,255,255,.82)}
 h3{font:700 15px/1.3 Sora,sans-serif;color:#fff;margin:0 0 4px;opacity:.95}
 p{margin:0}
 .sec p{font-size:15px}
