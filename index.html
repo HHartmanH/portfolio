@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Armand Lecomte</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Armand Lecomte</h1>
+  <div class="role"><span class="logo"><img src="images/logo-cdj.png" alt="Logo du CDJ" width="48" height="48"></span><span>Président<small>Club de développement de jeux vidéo de l'Université Laval</small></span></div>
+  <p class="sub">Étudiant en génie logiciel à l'Université Laval, développeur de jeux vidéo.</p>
+  <div class="links">
+    <a class="btn cv" href="Armand_Lecomte_CV.pdf" target="_blank" rel="noopener">Mon CV</a>
+    <a class="btn" href="https://www.linkedin.com/in/armand-lecomte-b33ba013a">LinkedIn</a>
+    <a class="btn" href="https://h-hart-h.itch.io/">itch.io</a>
+  </div>
+</header>
+<main>
+  <div class="filters" role="group" aria-label="Filtrer les projets">
+    <button class="filter" data-f="tous" aria-pressed="true">Tous</button>
+    <button class="filter" data-f="jeu" aria-pressed="false">Jeux</button>
+    <button class="filter" data-f="logiciel" aria-pressed="false">Logiciel</button>
+    <div class="techwrap">
+      <button class="filter tbtn" id="techBtn" aria-expanded="false" aria-controls="techPanel">Technologie : <b>Toutes</b> ▾</button>
+      <div class="panel" id="techPanel" hidden></div>
+    </div>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+<footer>armand-lecomte@hotmail.com · 873 559-1725</footer>
+<script src="projets.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
