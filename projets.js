@@ -31,7 +31,7 @@ window.PROJETS = [
     lien: "",
     projet: "Logiciel de rendu de scène inspiré de Unity, développé en équipe de six.",
     tache: "Implémentation de fonctionnalités de rendu graphique et d'interaction utilisateur.",
-    technologies: ["C++17", "OpenGL", "CLion"]
+    technologies: ["C++", "OpenGL", "CLion"]
   },
   {
     nom: "SolarA",
