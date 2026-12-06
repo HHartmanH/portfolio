@@ -30,7 +30,7 @@ window.PROJETS = [
     dessin: "cube",
     lien: "",
     projet: "Logiciel de rendu de scène inspiré de Unity, développé en équipe de six.",
-    tache: "Implémentation de fonctionnalités de rendu graphique et d'interaction utilisateur.",
+    tache: "Implémentation des fonctionnalités d'illumination des primitives vectorielles.",
     technologies: ["C++", "OpenGL", "CLion"]
   },
   {
@@ -41,7 +41,7 @@ window.PROJETS = [
     image: "images/solara.jpg",
     lien: "https://magic321.itch.io/solara",
     projet: "Jeu créé en une semaine sur le thème « Up & Down », en équipe de quatre.",
-    tache: "Programmation des mécaniques avec lesquelles le joueur interagit.",
+    tache: "Programmation des fonctionnalités de quêtes et des éléments d'interaction avec le joueur.",
     technologies: ["C#", "Unity", "Rider"]
   },
   {
@@ -52,7 +52,7 @@ window.PROJETS = [
     image: "images/arcadium-trip.jpg",
     lien: "https://dev-devy.itch.io/arcadium-trip",
     projet: "Prototype jouable d'environ 10 minutes selon un thème et un mandat imposés, en équipe de huit.",
-    tache: "Gestion de l'équipe et de la programmation, et maintien de l'intégration des fonctionnalités tout au long du projet.",
+    tache: "Gestion de l'équipe et de la programmation, maintien de l'intégration des fonctionnalités tout au long du projet, et soutien des autres membres dans leurs différentes tâches.",
     technologies: ["C#", "Unity", "Rider"]
   },
   {
@@ -64,7 +64,7 @@ window.PROJETS = [
     cadrage: "center 25%",
     lien: "https://cdjvul.github.io/Website-CDJVUL/#/projets",
     projet: "Jeu en réalité virtuelle conçu pour le festival de sciences et génie, en équipe de sept.",
-    tache: "Gestion de l'équipe et de la programmation, et maintien de l'intégration des fonctionnalités.",
+    tache: "Gestion de l'équipe et de la programmation, et soutien des autres membres dans leurs différentes tâches.",
     technologies: ["C#", "Unity", "Rider", "VR"]
   },
   {
@@ -76,7 +76,7 @@ window.PROJETS = [
     lien: "https://github.com/HHartmanH/HeatMyFloor",
     projet: "Application de modélisation de pièce avec gestion d'un plancher chauffant, en équipe de cinq.",
     tache: "Programmation de l'application, rédaction de rapports et élaboration de diagrammes UML.",
-    technologies: ["Java", "IntelliJ IDEA", "UML"]
+    technologies: ["Java", "IntelliJ IDEA"]
   },
   {
     nom: "Champifung",
@@ -97,7 +97,7 @@ window.PROJETS = [
     image: "images/pigeons-reparateurs.jpg",
     lien: "https://emfa.itch.io/pigeons-reparateurs-inc",
     projet: "Prototype jouable d'environ 10 minutes selon un thème et un mandat imposés, en équipe de huit.",
-    tache: "Programmation du jeu et présentation du prototype à des professionnels du milieu et à un jury.",
+    tache: "Programmation du jeu, level design et intégration des objets dans la scène.",
     technologies: ["C++", "Blueprint", "Unreal Engine 5", "Visual Studio 2022"]
   }
 ];
