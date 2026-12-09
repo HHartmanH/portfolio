@@ -27,7 +27,7 @@ window.PROJETS = [
     categorie: "logiciel",
     date: "En cours",
     lieu: "Cours Infographie, Université Laval",
-    dessin: "cube",
+    image: "images/rendu-3d.jpg",
     lien: "",
     projet: "Logiciel de rendu de scène inspiré de Unity, développé en équipe de six.",
     tache: "Implémentation des fonctionnalités d'illumination des primitives vectorielles.",
