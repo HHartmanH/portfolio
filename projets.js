@@ -56,7 +56,7 @@ window.PROJETS = [
     technologies: ["C#", "Unity", "Rider"]
   },
   {
-    nom: "Projet de session VR A26",
+    nom: "Projet de session VR A25",
     categorie: "jeu",
     date: "Automne 2025",
     lieu: "CDJ Université Laval",
